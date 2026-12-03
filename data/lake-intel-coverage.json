@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T11:53:11.107403Z",
+  "generatedAt": "2026-12-03T15:57:55.274332Z",
   "source": "Google News RSS headlines (unverified)",
   "lakes": {
     "bear-lake": {
@@ -64,7 +64,7 @@
       "items": []
     },
     "red-fleet": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "rockport": {
