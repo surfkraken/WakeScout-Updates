@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:31:47.101196Z",
+  "generatedAt": "2026-12-05T21:21:11.346635Z",
   "source": "Google News RSS headlines (unverified)",
   "lakes": {
     "bear-lake": {
@@ -20,7 +20,7 @@
       "items": []
     },
     "flaming-gorge": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "gunlock": {
@@ -52,7 +52,7 @@
       "items": []
     },
     "pineview": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "piute": {
@@ -60,11 +60,11 @@
       "items": []
     },
     "quail-creek": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "red-fleet": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "rockport": {
