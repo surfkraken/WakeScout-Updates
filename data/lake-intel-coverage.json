@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:40:29.014068Z",
+  "generatedAt": "2026-12-16T21:50:51.520188Z",
   "source": "Google News RSS headlines (unverified)",
   "lakes": {
     "bear-lake": {
@@ -8,7 +8,7 @@
       "items": []
     },
     "deer-creek": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "east-canyon": {
@@ -76,7 +76,7 @@
       "items": []
     },
     "scofield": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "starvation": {
@@ -96,7 +96,7 @@
       "items": []
     },
     "willard-bay": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "yuba": {
