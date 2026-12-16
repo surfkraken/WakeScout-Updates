@@ -1,106 +1,106 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T10:54:28.440737Z",
+  "generatedAt": "2026-12-16T06:40:29.014068Z",
   "source": "Google News RSS headlines (unverified)",
   "lakes": {
     "bear-lake": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "deer-creek": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "east-canyon": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "echo": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "flaming-gorge": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "gunlock": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "huntington": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "hyrum": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "jordanelle": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "lake-powell": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "millsite": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "otter-creek": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "pineview": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "piute": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "quail-creek": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "red-fleet": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "rockport": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "sand-hollow": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "scofield": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "starvation": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "steinaker": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "strawberry": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "utah-lake": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "willard-bay": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "yuba": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     }
   }
