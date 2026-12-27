@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:13:29.792778Z",
+  "generatedAt": "2026-12-27T18:31:10.619514Z",
   "source": "Google News RSS headlines (unverified)",
   "lakes": {
     "bear-lake": {
@@ -12,7 +12,7 @@
       "items": []
     },
     "east-canyon": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "echo": {
@@ -28,7 +28,7 @@
       "items": []
     },
     "huntington": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "hyrum": {
@@ -40,7 +40,7 @@
       "items": []
     },
     "lake-powell": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "millsite": {
@@ -52,7 +52,7 @@
       "items": []
     },
     "pineview": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "piute": {
@@ -96,11 +96,11 @@
       "items": []
     },
     "willard-bay": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "yuba": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     }
   }
