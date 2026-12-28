@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:31:10.619514Z",
+  "generatedAt": "2026-12-28T23:25:59.365640Z",
   "source": "Google News RSS headlines (unverified)",
   "lakes": {
     "bear-lake": {
@@ -12,7 +12,7 @@
       "items": []
     },
     "east-canyon": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "echo": {
@@ -24,11 +24,11 @@
       "items": []
     },
     "gunlock": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "huntington": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "hyrum": {
@@ -36,7 +36,7 @@
       "items": []
     },
     "jordanelle": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "lake-powell": {
@@ -52,7 +52,7 @@
       "items": []
     },
     "pineview": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "piute": {
@@ -60,7 +60,7 @@
       "items": []
     },
     "quail-creek": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "red-fleet": {
@@ -84,7 +84,7 @@
       "items": []
     },
     "steinaker": {
-      "status": "ok",
+      "status": "unavailable",
       "items": []
     },
     "strawberry": {
@@ -96,11 +96,11 @@
       "items": []
     },
     "willard-bay": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "yuba": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     }
   }
