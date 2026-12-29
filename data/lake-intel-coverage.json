@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T23:25:59.365640Z",
+  "generatedAt": "2026-12-29T20:52:15.665440Z",
   "source": "Google News RSS headlines (unverified)",
   "lakes": {
     "bear-lake": {
@@ -24,7 +24,7 @@
       "items": []
     },
     "gunlock": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "huntington": {
@@ -36,11 +36,11 @@
       "items": []
     },
     "jordanelle": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "lake-powell": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "millsite": {
@@ -60,7 +60,7 @@
       "items": []
     },
     "quail-creek": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "red-fleet": {
@@ -84,7 +84,7 @@
       "items": []
     },
     "steinaker": {
-      "status": "unavailable",
+      "status": "ok",
       "items": []
     },
     "strawberry": {
